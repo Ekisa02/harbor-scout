@@ -1,0 +1,8 @@
+{
+  "allowlist": ["127.0.0.1", "localhost"],
+  "ports": [22, 80, 443],
+  "authorization": {
+    "signer": "Jane Doe, Security Lead",
+    "statement": "We, Example Corp, authorize Harbor Scout operators to perform scoped tests on the listed assets between 2026-01-01 and 2026-12-31."
+  }
+}
